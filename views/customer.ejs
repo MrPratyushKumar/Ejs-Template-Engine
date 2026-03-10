@@ -1,0 +1,40 @@
+<%- include('components/CustomerHeader.ejs') %>
+
+
+<h1>This is our <%= title %></h1>
+
+
+<table border="1" cellpadding="10">
+  <thead>
+    <tr>
+      <th>ID</th>
+      <th>Name</th>
+      <th>Email</th>
+      <th>Phone</th>
+      <th>Age</th>
+      <th>City</th>
+      <th>Country</th>
+      <th>Status</th>
+      <th>Joined Date</th>
+      <th>Total Orders</th>
+      <th>Total Spent</th>
+    </tr>
+  </thead>
+  <tbody>
+    <% customers.forEach(customer => { %>
+      <tr>
+        <td><%= customer.id %></td>
+        <td><%= customer.name %></td>
+        <td><%= customer.email %></td>
+        <td><%= customer.phone %></td>
+        <td><%= customer.age %></td>
+        <td><%= customer.city %></td>
+        <td><%= customer.country %></td>
+        <td><%= customer.status %></td>
+        <td><%= customer.joinedDate %></td>
+        <td><%= customer.totalOrders %></td>
+        <td>$<%= customer.totalSpent %></td>
+      </tr>
+    <% }) %>
+  </tbody>
+</table>
